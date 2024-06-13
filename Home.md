@@ -238,7 +238,7 @@ Use the --local-folder option to specify the path where you've extracted all of 
 split-mbox is no longer necessary and is deprecated. Mbox file size should not impact restore performance in this version.
 
 ## --batch-size
-By default, GYB grabs the full content of 100 messages at a time for backup. If the mailbox has many very large messages, it may take a very long time for GYB to backup anything as it could be pulling down up to 5000 MB (100 messages x 50 MB each) of data for each batch. Try specifying something smaller like --batch-size 4. The batch size range is 1-100 as of version 0.44.
+By default, GYB grabs the full content of 10 messages at a time for backup. If the mailbox has many very large messages, it may take a very long time for GYB to backup anything as it could be pulling down up to 500 MB (10 messages x 50 MB each) of data for each batch. Try specifying something smaller like --batch-size 4. The batch size range is 1-100 as of version 0.44.
 
 ## --ca-file
 Specify a certificate authority to use for validating HTTPS hosts.
